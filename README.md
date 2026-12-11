@@ -1,1 +1,1 @@
-# spassfabrik-launcher
+# lifedistrict-launcher
