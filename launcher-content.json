@@ -10,7 +10,7 @@
     "image": "",
     "button": {
       "label": "ZUR CHARITY-SEITE",
-      "url": "https://charity-spassfabrik.netlify.app/"
+      "url": "https://charity-lifedistrict.github.io/"
     }
   },
   "streamers": [
@@ -22,9 +22,15 @@
     "label": "CHRISTMAS UPDATE TRAILER"
   },
   "saltychat": {
-    "pluginUrl": "https://raw.githubusercontent.com/AlBundy1107/spassfabrik-launcher/main/SaltyChat_4.1.0.ts3_plugin"
+    "pluginUrl": "https://raw.githubusercontent.com/AlBundy1107/lifedistrict-launcher/main/SaltyChat.ts3_plugin"
   },
   "news": [
+    {
+      "tag": "UPDATE",
+      "title": "Willkommen bei Life District Roleplay",
+      "text": "Neuer Name, neues Logo, gleiche Community. Der Launcher ist komplett auf Life District umgestellt.",
+      "date": "2026-12-11"
+    },
     {
       "tag": "CHARITY",
       "title": "Christmas Charity ist gestartet",
@@ -33,22 +39,75 @@
     },
     {
       "tag": "UPDATE",
-      "title": "Der neue Spassfabrik-Launcher",
+      "title": "Der neue Life District Launcher",
       "text": "Alles mit einem Klick installieren und direkt auf den Server joinen.",
       "date": "2026-11-28"
     }
   ],
   "changelog": [
     {
+      "version": "1.1.0",
+      "date": "11.12.2026",
+      "title": "Aus Spassfabrik wird Life District",
+      "items": [
+        "Neuer Name: Life District Roleplay",
+        "Neues Logo & Icon",
+        "Neues Weihnachts-Banner",
+        "Deine Einstellungen werden automatisch übernommen"
+      ]
+    },
+    {
       "version": "1.0.0",
       "date": "28.11.2026",
-      "title": "Der Spassfabrik-Launcher ist da",
+      "title": "Der Launcher ist da",
       "items": [
         "Alles mit einem Klick installieren",
         "Direkt auf den Server joinen",
         "Live-Reiter mit unseren Streamern",
         "Trailer direkt im Launcher ansehen"
       ]
+    }
+  ],
+  "partnerInfo": "Ihr wollt Partner werden? Meldet euch bei uns im Discord!",
+  "partners": [
+    {
+      "name": "NexusTweak",
+      "tag": "PC-Tuning",
+      "featured": true,
+      "color": "#2f7bff",
+      "description": "Mehr FPS, weniger Ruckler: NexusTweak optimiert deinen PC für maximale Gaming-Performance – perfekt für flüssiges Roleplay in der Stadt.",
+      "logo": "partners/nexustweak.png",
+      "perks": [
+        "10 % Rabatt mit unserem Code",
+        "Mehr FPS & weniger Ruckler",
+        "Optimiert für GTA V & FiveM"
+      ],
+      "code": "SpassFabrik",
+      "codeText": "10 % Rabatt",
+      "links": {
+        "discord": "https://discord.gg/CRYymTHSBu"
+      },
+      "logoRound": true
+    },
+    {
+      "name": "Forge Studios",
+      "tag": "Studio",
+      "color": "#ff4fa3",
+      "description": "Kreatives Studio mit starken Ideen – schau vorbei und entdecke ihre Projekte.",
+      "logo": "partners/forge-studios.png",
+      "links": {
+        "discord": "https://discord.gg/VHgDtykZ84"
+      }
+    },
+    {
+      "name": "CheaterStats",
+      "tag": "Anti-Cheat",
+      "color": "#ff2b3d",
+      "description": "Für faire Server: CheaterStats hilft dabei, Cheater in der FiveM-Community aufzuspüren.",
+      "logo": "partners/cheaterstats.png",
+      "links": {
+        "discord": "https://discord.gg/pJTSknzt8c"
+      }
     }
   ]
 }
